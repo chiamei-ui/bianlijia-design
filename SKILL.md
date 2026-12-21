@@ -7,7 +7,7 @@ description: 台塑便利家（智慧補充站）品牌設計規範：品牌色�
 
 > 本檔是台塑便利家設計工作的**唯一入口**。先讀本檔，再依要做的東西讀 `references/`。
 >
-> **本 skill 需要同時安裝 `ecoco-design`**：品牌無關的共用細節（對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、四種寬度、既有專案流程、出稿共用檢查）放在 `ecoco-design/references/shared/`，本 skill 用相對路徑 `../ecoco-design/references/shared/` 引用，兩個資料夾要並排放在同一層（例如都在 `~/.claude/skills/` 下）。
+> **本 skill 需要同時安裝 `ecoco-design`**：品牌無關的共用細節（注意力與資訊分層、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、四種寬度、既有專案流程、出稿共用檢查）放在 `ecoco-design/references/shared/`，本 skill 用相對路徑 `../ecoco-design/references/shared/` 引用，兩個資料夾要並排放在同一層（例如都在 `~/.claude/skills/` 下）。
 >
 > **只用本 skill 的色票與 Logo。** 不要套 ECOCO 的品牌色、元件配色或 Logo；`ecoco-design` 只讀 `references/shared/` 這個資料夾。
 
