@@ -39,7 +39,7 @@ bianlijia-design/
 
 ## 安裝
 
-本 skill **必須同時安裝 [ecoco-design](https://github.com/chiamei-ui/ecoco-design-skill)**。兩個品牌共用的設計細節（注意力與資訊分層、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、網頁四種寬度檢查、出稿共用檢查）放在 ecoco-design 裡，本 skill 用相對路徑 `../ecoco-design/references/shared/` 讀取。所以：
+本 skill **必須同時安裝 [ecoco-design](https://github.com/chiamei-ui/ecoco-design-skill)**。兩個品牌共用的設計細節（注意力與資訊分層、介面克制與一致性、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、網頁四種寬度檢查、出稿共用檢查）放在 ecoco-design 裡，本 skill 用相對路徑 `../ecoco-design/references/shared/` 讀取。所以：
 
 - 兩個資料夾要放在同一層（例如都在 `~/.claude/skills/` 下）。
 - ecoco-design 的資料夾名稱**必須是 `ecoco-design`**（不是 GitHub 上的 repo 名稱 `ecoco-design-skill`）。

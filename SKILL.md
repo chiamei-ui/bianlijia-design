@@ -7,7 +7,7 @@ description: 台塑便利家（智慧補充站）品牌設計規範：品牌色�
 
 > 本檔是台塑便利家設計工作的**唯一入口**。先讀本檔，再依要做的東西讀 `references/`。
 >
-> **本 skill 需要同時安裝 `ecoco-design`**：品牌無關的共用細節（注意力與資訊分層、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、四種寬度、既有專案流程、出稿共用檢查）放在 `ecoco-design/references/shared/`，本 skill 用相對路徑 `../ecoco-design/references/shared/` 引用，兩個資料夾要並排放在同一層（例如都在 `~/.claude/skills/` 下）。
+> **本 skill 需要同時安裝 `ecoco-design`**：品牌無關的共用細節（注意力與資訊分層、介面克制與一致性、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、四種寬度、既有專案流程、出稿共用檢查）放在 `ecoco-design/references/shared/`，本 skill 用相對路徑 `../ecoco-design/references/shared/` 引用，兩個資料夾要並排放在同一層（例如都在 `~/.claude/skills/` 下）。
 >
 > **只用本 skill 的色票與 Logo。** 不要套 ECOCO 的品牌色、元件配色或 Logo；`ecoco-design` 只讀 `references/shared/` 這個資料夾。
 
@@ -68,6 +68,7 @@ CTA 綠  #5CBEB2  Pantone 7472 C   → 次要行動、強調
 | Logo 檔、水精靈標誌、輔助圖形、角色 | `assets/catalog.md` |
 | 遇到沒有規範的地方 | `references/pending.md` |
 | 任何便利家設計（必讀）：注意力上限、資訊分層、工作流 | [`../ecoco-design/references/shared/attention-hierarchy.md`](../ecoco-design/references/shared/attention-hierarchy.md) |
+| 任何便利家設計（必讀）：少框少粗字、裝飾克制、圖示素材來源、引導提示與遮罩排版、一致性、有草稿就照草稿 | [`../ecoco-design/references/shared/ui-restraint.md`](../ecoco-design/references/shared/ui-restraint.md) |
 | 共用細節：對比算法、焦點、游標、減少動態 | [`../ecoco-design/references/shared/accessibility.md`](../ecoco-design/references/shared/accessibility.md) |
 | 共用細節：膠囊按鈕留白 | [`../ecoco-design/references/shared/pill-padding.md`](../ecoco-design/references/shared/pill-padding.md) |
 | 共用細節：網頁四種寬度檢查 | [`../ecoco-design/references/shared/responsive-check.md`](../ecoco-design/references/shared/responsive-check.md) |
@@ -77,7 +78,7 @@ CTA 綠  #5CBEB2  Pantone 7472 C   → 次要行動、強調
 
 ## 工作流程
 
-1. 確認要做的東西與尺寸 → 讀 `references/surfaces/platform-sizes.md`
+1. 使用者有給草稿 → 照草稿做成可編輯版，不重新設計（共用檔 `ui-restraint.md` 第 7 節）。確認要做的東西與尺寸 → 讀 `references/surfaces/platform-sizes.md`
 2. 讀 `references/brand-core.md`，套色、字型、Logo
 3. 有按鈕或網頁元件 → 讀 `references/components.md`
 4. 需要 Logo 或水精靈 → 從 `assets/` 取檔，照 `assets/catalog.md` 選版本
@@ -100,4 +101,4 @@ CTA 綠  #5CBEB2  Pantone 7472 C   → 次要行動、強調
 - [ ] 沒有 AI 自己畫的角色
 
 ### 共用項目
-- [ ] 逐項勾 [`../ecoco-design/references/shared/pre-ship-checklist.md`](../ecoco-design/references/shared/pre-ship-checklist.md)（注意力與工作流、對比門檻、鍵盤焦點、四種寬度、游標、減少動態、Hover 回饋、膠囊按鈕留白、瞇眼與灰階測試）。焦點色用 `references/components.md` 寫的值。
+- [ ] 逐項勾 [`../ecoco-design/references/shared/pre-ship-checklist.md`](../ecoco-design/references/shared/pre-ship-checklist.md)（注意力與工作流、克制與一致性、對比門檻、鍵盤焦點、四種寬度、游標、減少動態、Hover 回饋、膠囊按鈕留白、瞇眼與灰階測試）。焦點色用 `references/components.md` 寫的值。
