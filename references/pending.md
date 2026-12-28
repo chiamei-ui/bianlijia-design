@@ -17,8 +17,8 @@
 | 10 | 網頁字型 | 設計部確認 | 網頁用 Google Fonts `Noto Sans TC` | `brand-core.md` 第 4 節 |
 | 11 | 輔助圖形的精確規格（圓點間距、弧線粗細） | 設計部 | 弧線、泡泡的位置與配色照 `surfaces/social.md`；粗細照既有作品目測 | `assets/catalog.md`、`surfaces/social.md` |
 | 12 | v1 洗寶機台深度：資料夾寫 D67cm，貼膜檔名寫 87cm | 工程或設計部 | 兩個數字都列出，不擇一 | `surfaces/platform-sizes.md` |
-| 13 | 主標展示字的字型名稱 | 設計部 | 用 Noto Sans CJK TC Black，描邊照 `surfaces/social.md` 第 2 節 | `surfaces/social.md` |
+| 13 | 主標展示字的字型名稱 | 設計部 | 先用 Noto Sans CJK TC 最粗字重 Black，描邊照 `surfaces/social.md` 第 2 節 | `surfaces/social.md` |
 | 14 | 印刷物出血、色彩模式、解析度 | 設計部 | 照印刷廠規格 | `surfaces/platform-sizes.md` |
 | 15 | 機台 UI、LINE 開發頁的 XD 稿整理 | 有 XD 權限的人匯出或截圖 | 機台版型先照 `components.md`「機台操作畫面」；LINE 開發頁未納入 | `components.md` |
 | 16 | 後台／工具畫面的色彩面積規則（CIS 只有行銷應用範例） | 設計部或品牌負責人確認 | 中性淺色（白、`#EFEFED`）為主，主色藍只點在標題關鍵字、選中項的圖示、單一次要按鈕；選中項用 `#D4EAED` 實心底加粗字 | `SKILL.md` 核心規則 1、`brand-core.md` 2.3 節 |
-| 17 | 節慶夜景深藍的正式色值 | 設計部 | 沿用設計部提供的節慶底圖；沒有底圖就用主色藍，不自己調深藍 | `surfaces/social.md` 第 4 節 |
+| 17 | 節慶夜景深藍的正式色值 | 設計部 | 用取樣值約 `#004482`（從已發布的中秋賀圖取樣，非官方色票）；設計部有提供底圖時照底圖 | `surfaces/social.md` 第 4 節 |

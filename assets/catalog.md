@@ -62,7 +62,7 @@
 
 ## 輔助圖形
 
-- **同心弧線、泡泡、水波、圓點**：已定成便利家社群與行銷圖的招牌裝飾，位置與配色照 [`../references/surfaces/social.md`](../references/surfaces/social.md)「裝飾」。
+- **同心弧線、泡泡、水波、圓點（網點）、格紋**：已定成便利家社群與行銷圖的招牌裝飾，位置與配色照 [`../references/surfaces/social.md`](../references/surfaces/social.md)「裝飾」。
 - 下表是 CIS 的應用範例，CIS 沒有寫圓點間距與弧線粗細，**不要宣稱那些數值是官方規範**。
 - 其他圖形當裝飾用時照共用檔 [`ui-restraint.md`](../../ecoco-design/references/shared/ui-restraint.md) 第 2 節：少量、小面積，不滿版、不搶主體。大型水精靈標誌出血裁切只能當主視覺，不能當裝飾。
 
