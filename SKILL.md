@@ -68,7 +68,7 @@ CTA 綠  #5CBEB2  Pantone 7472 C   → 次要行動、強調
 | Logo 檔、水精靈標誌、輔助圖形、角色 | `assets/catalog.md` |
 | 遇到沒有規範的地方 | `references/pending.md` |
 | 任何便利家設計（必讀）：注意力上限、資訊分層、工作流 | [`../ecoco-design/references/shared/attention-hierarchy.md`](../ecoco-design/references/shared/attention-hierarchy.md) |
-| 任何便利家設計（必讀）：少框少粗字、裝飾克制、圖示素材來源、引導提示與遮罩排版、一致性、有草稿就照草稿 | [`../ecoco-design/references/shared/ui-restraint.md`](../ecoco-design/references/shared/ui-restraint.md) |
+| 任何便利家設計（必讀）：少框少粗字、裝飾克制、圖示素材來源、引導提示與遮罩排版、一致性、有草稿就照草稿、避免 AI 味 | [`../ecoco-design/references/shared/ui-restraint.md`](../ecoco-design/references/shared/ui-restraint.md) |
 | 共用細節：對比算法、焦點、游標、減少動態 | [`../ecoco-design/references/shared/accessibility.md`](../ecoco-design/references/shared/accessibility.md) |
 | 共用細節：膠囊按鈕留白 | [`../ecoco-design/references/shared/pill-padding.md`](../ecoco-design/references/shared/pill-padding.md) |
 | 共用細節：網頁四種寬度檢查 | [`../ecoco-design/references/shared/responsive-check.md`](../ecoco-design/references/shared/responsive-check.md) |
