@@ -10,9 +10,11 @@
 - **品牌色**：主色藍 `#0057B7`、CTA 橘 `#FFA000`、CTA 藍綠 `#00A0BB`、CTA 綠 `#5CBEB2`、輔助色 `#D4EAED`、`#EFEFED`、`#FFFFFF`，含 Pantone、CMYK、RGB 與文字對比實算
 - **字型**：Noto Sans CJK TC（網頁用 Noto Sans TC）
 - **Logo 與水精靈標誌**：橫式、直式、直書、Logo｜智慧補充站、水精靈標誌三種版本；藍色版 SVG 與白色版 PNG；使用與禁用規則、最小尺寸
-- **版位尺寸**：補充站機台螢幕廣告頁、待機頁下方列、LINE 圖文選單、社群 icon、社群貼文、簡報
+- **版位尺寸**：補充站機台螢幕廣告頁、待機頁下方列、LINE 圖文選單與推播、社群 icon、社群貼文、簡報
 - **機台尺寸與貼膜**：v1 洗寶機台外尺寸；機台貼膜（含 v2 水精靈機台各面可改區）、遮擋螢幕板、立牌尺寸
-- **元件**：按鈕配色與文字色規則
+- **角色**：便利家版角色造型與使用規則（檔案向設計部索取）
+- **社群與行銷圖**：藍白分割構圖、標題字、同心弧線與泡泡、節慶圖、雙品牌露出
+- **元件**：按鈕配色與文字色規則、機台操作畫面版型
 - **出稿檢查清單**
 
 ```
@@ -23,7 +25,8 @@ bianlijia-design/
 │   ├── components.md                # 按鈕、CTA、網頁元件
 │   ├── pending.md                   # 待補資料與暫行做法
 │   └── surfaces/
-│       └── platform-sizes.md        # 數位版位、機台外尺寸、貼膜與實體物尺寸
+│       ├── platform-sizes.md        # 數位版位、機台外尺寸、貼膜與實體物尺寸
+│       └── social.md                # 社群與行銷圖：構圖、標題字、裝飾、節慶、雙品牌
 └── assets/
     ├── catalog.md                   # 素材目錄與選用規則
     └── logo/
@@ -39,13 +42,13 @@ bianlijia-design/
 
 ## 安裝
 
-本 skill **必須同時安裝 [ecoco-design](https://github.com/chiamei-ui/ecoco-design-skill)**。兩個品牌共用的設計細節（注意力與資訊分層、介面克制與一致性、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、網頁四種寬度檢查、出稿共用檢查）放在 ecoco-design 裡，本 skill 用相對路徑 `../ecoco-design/references/shared/` 讀取。所以：
+本 skill **必須同時安裝 [ecoco-design](https://github.com/chiamei-ui/ecoco-design-skill)**。兩個品牌共用的設計細節（注意力與資訊分層、介面克制與一致性、社群與行銷圖共用做法、對比門檻、鍵盤焦點、游標、減少動態、膠囊按鈕留白、網頁四種寬度檢查、出稿共用檢查）放在 ecoco-design 裡，本 skill 用相對路徑 `../ecoco-design/references/shared/` 讀取。所以：
 
 - 兩個資料夾要放在同一層（例如都在 `~/.claude/skills/` 下）。
 - ecoco-design 的資料夾名稱**必須是 `ecoco-design`**（不是 GitHub 上的 repo 名稱 `ecoco-design-skill`）。
 - 本 skill 的資料夾名稱建議用 `bianlijia-design`。
 
-> 本 skill 只從 ecoco-design 讀 `references/shared/`，不會套用 ECOCO 的品牌色或 Logo。
+> 本 skill 只從 ecoco-design 讀 `references/shared/`，不會套用 ECOCO 的品牌色或 Logo（跟 ECOCO 合辦的雙品牌圖除外）。
 
 ### macOS / Linux
 
@@ -108,7 +111,7 @@ cd ~/.claude/skills/ecoco-design && git pull
 
 也可以直接輸入 `/bianlijia-design` 指定使用。
 
-> ECOCO 品牌的設計請用 ecoco-design；兩個品牌的色票與 Logo 不混用。
+> ECOCO 品牌的設計請用 ecoco-design；兩個品牌的色票與 Logo 不混用（合辦的雙品牌圖除外）。
 
 ### 使用範例
 
@@ -129,9 +132,9 @@ cd ~/.claude/skills/ecoco-design && git pull
 本 skill 有些項目還沒有官方資料，完整清單與暫行做法見 [`references/pending.md`](references/pending.md)。重點：
 
 - **品牌手冊版本**：目前依據的 CIS PDF 可能不是最新版，設計部重新匯出後要回頭核對頁碼與色值。
-- **還沒有的素材**：純字樣 Logo、「POWERED BY 台塑生醫」背書標誌單獨檔案、角色去背檔與設定（目前**不使用、不生成**便利家角色）。
-- **暫定的規則**：內文文字色（暫用 `#000000`）、焦點色（暫用主色藍）、網頁字型、後台／工具畫面的色彩面積、元件細部規範（按鈕尺寸、圓角、卡片、表單等）。
-- **待確認的尺寸**：v1 洗寶機台深度（67cm 與 87cm 兩個數字並列）、社群貼文常用尺寸、印刷物出血與色彩模式。
+- **還沒有的素材**：純字樣 Logo、「POWERED BY 台塑生醫」背書標誌單獨檔案、便利家版角色的去背檔與 3D 檔（造型規則已定，檔案向設計部索取，**不要用 AI 生成**）。
+- **暫定的規則**：內文文字色（標題用主色藍，內文暫用取樣的深灰）、焦點色（暫用主色藍）、網頁字型、後台／工具畫面的色彩面積、元件細部規範（按鈕尺寸、圓角、卡片、表單等）。
+- **待確認的尺寸**：v1 洗寶機台深度（67cm 與 87cm 兩個數字並列）、印刷物出血與色彩模式。
 
 規範檔中以 **【官方】**、**【慣例】**、**【暫定】** 標示每條規則的依據；標 **【暫定】** 的值在正式資料補上後會修改。
 

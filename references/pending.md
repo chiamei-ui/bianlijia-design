@@ -10,14 +10,15 @@
 | 3 | 純字樣 Logo（只有「台塑便利家」五個字，CIS p.6 有出現）的藍、白 SVG＋PNG | 設計部 | 不使用純字樣版，改用橫式 Logo | `assets/catalog.md` |
 | 4 | 「POWERED BY 台塑生醫」背書標誌單獨檔案 | 設計部 | 需要時向設計部要檔，不要自己拼字 | `assets/catalog.md` |
 | 5 | Logo 淨空「1X」的 X 定義 | 設計部 | 四周保留明顯空白，不讓文字或圖形貼近 Logo | `brand-core.md` 第 5 節 |
-| 6 | 角色設定（名字、個性、使用場景、去背檔、禁用規則） | 品牌負責人／設計部 | 不使用、不生成角色 | `assets/catalog.md` |
-| 7 | 元件規範（按鈕尺寸、圓角、卡片、表單、導覽、表格、badge） | 設計部；機台 UI 可從 XD 稿整理 | 只用品牌色，結構照共用檔；回報列出自訂了哪些樣式 | `components.md` |
-| 8 | 內文文字色、次要文字色 | 設計部 | 深色字暫用 `#000000`（CIS p.9 黑白應用） | `brand-core.md` 2.2 節 |
+| 6 | 便利家版角色的檔案：平面版與 3D 版去背檔、各角色名稱與個性設定 | 設計部 | 造型與構圖規則已定（`assets/catalog.md`）；檔案向設計部索取，拿不到就不放角色，不要生成 | `assets/catalog.md` |
+| 7 | 元件規範（按鈕尺寸、圓角、卡片、表單、導覽、表格、badge） | 設計部；機台 UI 可從 XD 稿整理 | 機台操作畫面照 `components.md` 的版型；其他只用品牌色，結構照共用檔；回報列出自訂了哪些樣式 | `components.md` |
+| 8 | 內文文字色、次要文字色的正式色值 | 設計部 | 標題用主色藍，小標 `#4D4D4D`、內文 `#666666`（從作品取樣） | `brand-core.md` 2.2 節 |
 | 9 | 焦點色 | 設計部 | 暫用主色 `#0057B7`，藍底區用白色 | `components.md` |
 | 10 | 網頁字型 | 設計部確認 | 網頁用 Google Fonts `Noto Sans TC` | `brand-core.md` 第 4 節 |
-| 11 | 輔助圖形規則（圓點間距、弧線粗細、配色組合） | 設計部 | 只當參考範例，對照 CIS p.14–17；當裝飾用時少量、小面積，見 `assets/catalog.md` | `assets/catalog.md` |
+| 11 | 輔助圖形的精確規格（圓點間距、弧線粗細） | 設計部 | 弧線、泡泡的位置與配色照 `surfaces/social.md`；粗細照既有作品目測 | `assets/catalog.md`、`surfaces/social.md` |
 | 12 | v1 洗寶機台深度：資料夾寫 D67cm，貼膜檔名寫 87cm | 工程或設計部 | 兩個數字都列出，不擇一 | `surfaces/platform-sizes.md` |
-| 13 | 社群貼文（FB、IG）常用尺寸 | 品牌負責人 | 只有聖誕賀圖 1080×1350 一例 | `surfaces/platform-sizes.md` |
+| 13 | 主標展示字的字型名稱 | 設計部 | 用 Noto Sans CJK TC Black，描邊照 `surfaces/social.md` 第 2 節 | `surfaces/social.md` |
 | 14 | 印刷物出血、色彩模式、解析度 | 設計部 | 照印刷廠規格 | `surfaces/platform-sizes.md` |
-| 15 | 機台 UI、LINE 開發頁的 XD 稿整理 | 有 XD 權限的人匯出或截圖 | 未納入本 skill | `components.md` |
+| 15 | 機台 UI、LINE 開發頁的 XD 稿整理 | 有 XD 權限的人匯出或截圖 | 機台版型先照 `components.md`「機台操作畫面」；LINE 開發頁未納入 | `components.md` |
 | 16 | 後台／工具畫面的色彩面積規則（CIS 只有行銷應用範例） | 設計部或品牌負責人確認 | 中性淺色（白、`#EFEFED`）為主，主色藍只點在標題關鍵字、選中項的圖示、單一次要按鈕；選中項用 `#D4EAED` 實心底加粗字 | `SKILL.md` 核心規則 1、`brand-core.md` 2.3 節 |
+| 17 | 節慶夜景深藍的正式色值 | 設計部 | 沿用設計部提供的節慶底圖；沒有底圖就用主色藍，不自己調深藍 | `surfaces/social.md` 第 4 節 |
