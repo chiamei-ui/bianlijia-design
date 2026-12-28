@@ -41,7 +41,7 @@ description: 台塑便利家（智慧補充站）品牌設計規範：品牌色�
 5. **字型只用 Noto Sans CJK TC**，中英文同一套（CIS p.11）。
 6. **不用漸層**：一般圖卡、機台螢幕、LINE 一律純色，也不加光暈；只有節慶形象圖（例如聖誕賀圖）可以用漸層和光暈。
 7. **淺色背景用 CIS 輔助色** `#EFEFED`、`#D4EAED` 或白，不混用其他品牌的背景色。
-8. **便利家有正式角色**：ECOCO 角色換穿白 T 加藍色水滴 e。只用設計部提供的檔案，AI 不要自己畫、生成或改衣服（見 `assets/catalog.md`）。
+8. **便利家有 6 個正式角色**：北極熊、海豹、海龜、亮寶、安哥、洗寶，都穿白 T 加藍色水滴 e。只用 `assets/characters/` 的檔案，AI 不要自己畫、生成或改衣服（見 `assets/catalog.md`）。
 9. **節慶也維持藍色系**：底色用主色藍、夜空深藍或淺藍，不換成紅、橘大色塊（見 `references/surfaces/social.md`）。
 10. **沒有依據的規範不要編**：`references/pending.md` 列的項目還沒有官方資料，遇到時照該檔的暫行做法，並在回報裡註明。
 
@@ -88,7 +88,7 @@ CTA 綠  #5CBEB2  Pantone 7472 C   → 次要行動、強調
 1. 使用者有給草稿 → 照草稿做成可編輯版，不重新設計（共用檔 `ui-restraint.md` 第 7 節）。確認要做的東西與尺寸 → 讀 `references/surfaces/platform-sizes.md`
 2. 讀 `references/brand-core.md`，套色、字型、Logo
 3. 有按鈕或網頁元件 → 讀 `references/components.md`
-4. 需要 Logo 或水精靈 → 從 `assets/` 取檔，照 `assets/catalog.md` 選版本
+4. 需要 Logo、水精靈標誌或角色 → 從 `assets/` 取檔，照 `assets/catalog.md` 選版本
 5. 做出稿檢查（下方兩份都要勾）；能截圖就截圖自己看一次
 
 ---
@@ -105,7 +105,7 @@ CTA 綠  #5CBEB2  Pantone 7472 C   → 次要行動、強調
 - [ ] 一般圖卡、機台螢幕、LINE 沒有漸層與光暈（只有節慶形象圖可以用）
 - [ ] 「POWERED BY 台塑生醫」只出現在機台上（CIS p.13）
 - [ ] 機台螢幕廣告底部留給黑底操作提示列（見 `references/surfaces/platform-sizes.md`）
-- [ ] 角色是便利家版（白 T 加藍色水滴 e，沒有黃手套與紅吊帶），用設計部的檔案，沒有 AI 生成或改衣服；雙品牌圖照設計部提供的組合
+- [ ] 角色是便利家版（白 T 加藍色水滴 e，沒有黃手套與紅吊帶），用 `assets/characters/` 或設計部提供的檔案，沒有 AI 生成或改衣服；雙品牌圖照設計部提供的組合
 - [ ] 社群圖：底色是藍色系（ECOCO 主辦的雙品牌圖除外）；有用弧線時從角落出血；標題照 `references/surfaces/social.md`；節慶圖沒有換成紅、橘大色塊
 - [ ] 淺底上的標題用主色藍，內文用深灰，沒有用純黑
 
