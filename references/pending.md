@@ -15,7 +15,7 @@
 | 8 | 內文文字色、次要文字色 | 設計部 | 深色字暫用 `#000000`（CIS p.9 黑白應用） | `brand-core.md` 2.2 節 |
 | 9 | 焦點色 | 設計部 | 暫用主色 `#0057B7`，藍底區用白色 | `components.md` |
 | 10 | 網頁字型 | 設計部確認 | 網頁用 Google Fonts `Noto Sans TC` | `brand-core.md` 第 4 節 |
-| 11 | 輔助圖形規則（圓點間距、弧線粗細、配色組合） | 設計部 | 只當參考範例，對照 CIS p.14–17 | `assets/catalog.md` |
+| 11 | 輔助圖形規則（圓點間距、弧線粗細、配色組合） | 設計部 | 只當參考範例，對照 CIS p.14–17；當裝飾用時少量、小面積，見 `assets/catalog.md` | `assets/catalog.md` |
 | 12 | v1 洗寶機台深度：資料夾寫 D67cm，貼膜檔名寫 87cm | 工程或設計部 | 兩個數字都列出，不擇一 | `surfaces/platform-sizes.md` |
 | 13 | 社群貼文（FB、IG）常用尺寸 | 品牌負責人 | 只有聖誕賀圖 1080×1350 一例 | `surfaces/platform-sizes.md` |
 | 14 | 印刷物出血、色彩模式、解析度 | 設計部 | 照印刷廠規格 | `surfaces/platform-sizes.md` |
